@@ -36,12 +36,14 @@
       border-collapse: collapse;
       background: white;
       box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      width: max-content;
+      max-width: 100%;
     }
     th, td {
       border: 1px solid #e5e7eb;
-      padding: 4px 6px;
+      padding: 2px 4px;
       text-align: center;
-      min-width: 50px;
+      min-width: 35px;
     }
     th {
       background: #f3f4f6;
@@ -123,7 +125,6 @@
         const td = document.createElement("td");
         if(v >= 0.05) {
           td.textContent = v.toFixed(1) + "%";
-          // gradient from red (low) to green (high)
           const ratio = v / maxValue;
           const red = Math.floor(255 * (1 - ratio));
           const green = Math.floor(255 * ratio);
